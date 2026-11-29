@@ -1,0 +1,45 @@
+check-sources 2026-11-29T10:26:02.689Z
+
+== Steam Refunds  https://store.steampowered.com/steam_refunds/
+   HTTP 200, 36714 bytes, 7537 chars of text
+   - refund_window_days (int, material) hint "days of purchase": 2 sentence(s)
+       > Refunds on Downloadable Content (Steam store content usable within another game or software application, "DLC") DLC purchased from the Steam store is refundable within fourteen days of purchase, and if the underlying tit
+       > Steam Wallet Refunds You may request a refund for Steam Wallet funds within fourteen days of purchase if they were purchased on Steam and if you have not used any of those funds.
+   - playtime_limit_hours (int, material) hint "played for less than": 2 sentence(s)
+       > Valve will, upon request via help.steampowered.com , issue a refund for any reason, if the request is made within the required return period, and, in the case of games, if the title has been played for less than two hour
+       > Refunds on Downloadable Content (Steam store content usable within another game or software application, "DLC") DLC purchased from the Steam store is refundable within fourteen days of purchase, and if the underlying tit
+   - subscription_refund_hours (int) hint "hours of the initial purchase": 1 sentence(s)
+       > If a renewable subscription has not been used during the current billing cycle, you may request a refund within 48 hours of the initial purchase or within 48 hours of any automatic renewal.
+
+== Gumroad pricing  https://gumroad.com/pricing
+   HTTP 200, 47603 bytes, 4076 chars of text
+   - fee_percent (decimal, material) hint "Per transaction for all sales": 1 sentence(s)
+       > 10% + $0.50 Per transaction for all sales through your profile or direct links to your customers.
+   - fixed_fee_usd (decimal, material) hint "Per transaction for all sales through": 1 sentence(s)
+       > 10% + $0.50 Per transaction for all sales through your profile or direct links to your customers.
+   - discover_fee_percent (decimal, material) hint "discover marketplace": 1 sentence(s)
+       > 30% Per transaction when new customers find and buy from you through our discover marketplace.
+   - merchant_of_record (bool) hint "merchant of record": 3 sentence(s)
+       > Tax management We're a Merchant of Record Since January 1, 2025, Gumroad handles ALL your tax obligations.
+       > Gumroad is your merchant of record, which means we automatically handle all sales tax collection and remittance worldwide.
+       > We collect taxes in regions where we have tax obligations as a merchant of record.
+
+== GitHub Terms of Service  https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+   HTTP 200, 367201 bytes, 48786 chars of text
+   - governing_law (enum, material) hint "governed by": 3 sentence(s)
+       > If your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement, those agreements govern the use of your data in connection with AI Features and Section J.3 does not apply to you.
+       > and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a
+       > Governing Law Except to the extent applicable law provides otherwise, this Agreement between you and GitHub and any access to or use of the Website or the Service are governed by the federal laws of the United States of 
+   - arbitration_required (bool, material) hint "arbitration": 0 sentence(s)
+   - notice_days_material_changes (int, material) hint "notice of material changes": 1 sentence(s)
+       > Changes to these Terms of Service We may modify this agreement, but we will give you 30 days' notice of material changes.
+   - invoice_payment_days (int) hint "invoice date": 1 sentence(s)
+       > User must pay the fees within thirty (30) days of the GitHub invoice date.
+   - data_deletion_days (int) hint "days of cancellation": 2 sentence(s)
+       > Upon Cancellation We will retain and use your information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements, but barring legal requirements, we will delete your full profile 
+       > You must make this request within 90 days of cancellation, termination, or downgrade.
+
+== DuckDuckGo Privacy Policy  https://duckduckgo.com/privacy
+   HTTP 200, 132485 bytes, 13707 chars of text
+   - data_sold_to_third_parties (bool, material) hint "sell your personal information": 1 sentence(s)
+       > We do not sell your personal information.
