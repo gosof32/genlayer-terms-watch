@@ -31,7 +31,6 @@ amount: {amount},
 }}
 
 """
-
       task = """For every transaction, validate that the user sending the Coins has
 enough balance. If any transaction is invalid, it shouldn't be processed.
 Update the balances based on the valid transactions only.
